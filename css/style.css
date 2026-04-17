@@ -1,0 +1,573 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+ 
+    :root {
+      --bg: #000;
+      --text: #f5f5f7;
+      --text-muted: #6e6e73;
+      --accent: #0071e3;
+      --accent-hover: #0077ed;
+      --nav-bg: rgba(0,0,0,0.85);
+      --card-bg: #1c1c1e;
+      --border: rgba(255,255,255,0.08);
+ 
+      /* Cor ativa do telefone */
+      --phone-color: #4a5240;
+      --phone-shine: #6b7a5a;
+    }
+ 
+    html { scroll-behavior: smooth; }
+ 
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 17px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+ 
+    /* ── NAV ── */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--nav-bg);
+      backdrop-filter: saturate(180%) blur(20px);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 40px;
+      height: 52px;
+    }
+ 
+    .nav-logo {
+      font-size: 22px;
+      color: var(--text);
+      text-decoration: none;
+    }
+ 
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      list-style: none;
+    }
+ 
+    .nav-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color .2s;
+    }
+ 
+    .nav-links a:hover { color: var(--text); }
+ 
+    .nav-cta {
+      background: var(--accent);
+      color: #fff !important;
+      padding: 6px 16px;
+      border-radius: 980px;
+      font-size: 13px !important;
+      transition: background .2s !important;
+    }
+ 
+    .nav-cta:hover { background: var(--accent-hover) !important; color: #fff !important; }
+ 
+    /* ── BANNER TOPO ── */
+    .top-banner {
+      background: #1c1c1e;
+      text-align: center;
+      padding: 10px 20px;
+      font-size: 13px;
+      color: var(--text-muted);
+      border-bottom: 1px solid var(--border);
+    }
+ 
+    .top-banner a { color: var(--accent); text-decoration: none; }
+    .top-banner a:hover { text-decoration: underline; }
+ 
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 80px 20px 40px;
+      position: relative;
+      overflow: hidden;
+    }
+ 
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 80% 50% at 50% 0%, rgba(120,160,100,0.12) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 40% at 20% 80%, rgba(0,113,227,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+ 
+    .hero-eyebrow {
+      font-size: 13px;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      animation: fadeUp .8s ease both;
+    }
+ 
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(56px, 10vw, 96px);
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: -.02em;
+      margin-bottom: 8px;
+      animation: fadeUp .9s .1s ease both;
+    }
+ 
+    .hero-title span {
+      background: linear-gradient(135deg, #c8d5b0 0%, #8aaa70 40%, #4a6640 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+ 
+    .hero-subtitle {
+      font-size: clamp(20px, 3vw, 28px);
+      font-weight: 300;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      animation: fadeUp 1s .2s ease both;
+    }
+ 
+    .price-tag {
+      font-size: 22px;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      animation: fadeUp 1s .3s ease both;
+    }
+ 
+    .price-tag strong { color: var(--text); font-weight: 500; }
+ 
+    .hero-buttons {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 60px;
+      animation: fadeUp 1s .4s ease both;
+    }
+ 
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 14px 28px;
+      border-radius: 980px;
+      font-size: 17px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+      transition: transform .15s, box-shadow .15s, background .2s;
+    }
+ 
+    .btn:hover { transform: scale(1.03); }
+ 
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+    }
+ 
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 8px 32px rgba(0,113,227,.4);
+    }
+ 
+    .btn-secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 1.5px solid rgba(0,113,227,.4);
+    }
+ 
+    .btn-secondary:hover {
+      background: rgba(0,113,227,.08);
+      border-color: var(--accent);
+    }
+ 
+    /* ── TELEFONE 3D CSS ── */
+    .phone-wrapper {
+      animation: fadeUp 1s .5s ease both;
+      position: relative;
+      display: inline-block;
+    }
+ 
+    .phone-scene {
+      perspective: 900px;
+      display: inline-block;
+    }
+ 
+    .phone {
+      width: 220px;
+      height: 440px;
+      background: var(--phone-color);
+      border-radius: 40px;
+      position: relative;
+      box-shadow:
+        0 0 0 2px var(--phone-shine),
+        0 0 0 3px rgba(0,0,0,.6),
+        20px 40px 80px rgba(0,0,0,.7),
+        -4px -4px 20px rgba(255,255,255,.04),
+        inset 0 0 60px rgba(0,0,0,.3);
+      transform: rotateX(12deg) rotateY(-18deg);
+      transform-style: preserve-3d;
+      transition: background .6s ease, box-shadow .6s ease, transform .6s ease;
+      animation: phoneFloat 4s ease-in-out infinite;
+    }
+ 
+    @keyframes phoneFloat {
+      0%, 100% { transform: rotateX(12deg) rotateY(-18deg) translateY(0); }
+      50%       { transform: rotateX(10deg) rotateY(-16deg) translateY(-12px); }
+    }
+ 
+    /* Tela */
+    .phone-screen {
+      position: absolute;
+      inset: 10px;
+      background: #0a0a0a;
+      border-radius: 32px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+ 
+    .screen-glow {
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 50% at 50% 30%, rgba(120,180,100,.15), transparent 70%);
+      transition: background .6s;
+    }
+ 
+    .screen-time {
+      font-size: 52px;
+      font-weight: 300;
+      letter-spacing: -.03em;
+      color: #fff;
+      position: relative;
+      z-index: 1;
+    }
+ 
+    .screen-date {
+      font-size: 13px;
+      color: rgba(255,255,255,.6);
+      margin-top: 4px;
+      position: relative;
+      z-index: 1;
+    }
+ 
+    /* Câmeras */
+    .camera-island {
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 90px;
+      height: 30px;
+      background: #0a0a0a;
+      border-radius: 20px;
+      z-index: 10;
+      box-shadow: inset 0 1px 3px rgba(255,255,255,.1);
+    }
+ 
+    .camera-dot {
+      position: absolute;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #1a1a1a;
+      top: 50%;
+      transform: translateY(-50%);
+      right: 14px;
+      box-shadow: inset 0 0 3px rgba(255,255,255,.2);
+    }
+ 
+    /* Botões laterais */
+    .side-btn {
+      position: absolute;
+      background: var(--phone-shine);
+      border-radius: 2px;
+      transition: background .6s;
+    }
+ 
+    .btn-power {
+      right: -3px;
+      top: 100px;
+      width: 3px;
+      height: 60px;
+    }
+ 
+    .btn-vol-up {
+      left: -3px;
+      top: 90px;
+      width: 3px;
+      height: 36px;
+    }
+ 
+    .btn-vol-down {
+      left: -3px;
+      top: 136px;
+      width: 3px;
+      height: 36px;
+    }
+ 
+    .btn-silent {
+      left: -3px;
+      top: 70px;
+      width: 3px;
+      height: 18px;
+    }
+ 
+    /* Câmera traseira (decorativa) */
+    .camera-back {
+      position: absolute;
+      top: 50px;
+      left: 28px;
+      width: 70px;
+      height: 70px;
+      background: rgba(0,0,0,.4);
+      border-radius: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,.5), inset 0 0 0 1px rgba(255,255,255,.08);
+    }
+ 
+    .cam-lens {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #2a2a2a, #000);
+      box-shadow: 0 0 0 2px rgba(255,255,255,.1), 0 0 8px rgba(0,0,0,.8);
+    }
+ 
+    /* Reflexo */
+    .phone::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 40px;
+      background: linear-gradient(135deg, rgba(255,255,255,.07) 0%, transparent 50%);
+      pointer-events: none;
+    }
+ 
+    /* Sombra no chão */
+    .phone-shadow {
+      width: 180px;
+      height: 30px;
+      background: radial-gradient(ellipse, rgba(0,0,0,.5) 0%, transparent 70%);
+      margin: 20px auto 0;
+      filter: blur(8px);
+    }
+ 
+    /* ── SELETOR DE COR ── */
+    .color-section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+ 
+    .color-section h2 {
+      font-size: 14px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-bottom: 8px;
+    }
+ 
+    .color-name {
+      font-size: 20px;
+      font-weight: 500;
+      margin-bottom: 28px;
+      transition: opacity .3s;
+    }
+ 
+    .color-swatches {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+ 
+    .swatch {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      cursor: pointer;
+      border: 2px solid transparent;
+      outline: 2px solid transparent;
+      transition: outline-color .2s, transform .2s, border-color .2s;
+      position: relative;
+    }
+ 
+    .swatch:hover { transform: scale(1.15); }
+ 
+    .swatch.active {
+      border-color: var(--bg);
+      outline-color: var(--text);
+    }
+ 
+    /* Cores disponíveis */
+    .swatch-verde    { background: #4a5240; }
+    .swatch-preto    { background: #1c1c1c; }
+    .swatch-branco   { background: #f5f2ee; }
+    .swatch-azul     { background: #2a3f5f; }
+    .swatch-dourado  { background: #c8a96e; }
+ 
+    /* ── FEATURES ── */
+    .features {
+      padding: 80px 20px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+ 
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+ 
+    .feature-card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+      transition: transform .2s, border-color .2s;
+    }
+ 
+    .feature-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255,255,255,.15);
+    }
+ 
+    .feat-icon {
+      font-size: 36px;
+      margin-bottom: 16px;
+      display: block;
+    }
+ 
+    .feat-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 22px;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+ 
+    .feat-desc {
+      font-size: 15px;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+ 
+    /* ── SPECS ── */
+    .specs {
+      padding: 80px 20px;
+      max-width: 720px;
+      margin: 0 auto;
+      border-top: 1px solid var(--border);
+    }
+ 
+    .specs h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 36px;
+      margin-bottom: 40px;
+      text-align: center;
+    }
+ 
+    .spec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 20px 0;
+      border-bottom: 1px solid var(--border);
+      gap: 20px;
+    }
+ 
+    .spec-label {
+      color: var(--text-muted);
+      font-size: 14px;
+      min-width: 140px;
+    }
+ 
+    .spec-value {
+      font-size: 15px;
+      text-align: right;
+      flex: 1;
+    }
+ 
+    /* ── CTA FINAL ── */
+    .cta-section {
+      text-align: center;
+      padding: 100px 20px;
+      background: linear-gradient(to bottom, transparent, #0a0f08, transparent);
+      position: relative;
+      overflow: hidden;
+    }
+ 
+    .cta-section::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 60% 60% at 50% 50%, rgba(80,120,60,.12), transparent);
+      pointer-events: none;
+    }
+ 
+    .cta-section h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(36px, 6vw, 64px);
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+ 
+    .cta-section p {
+      font-size: 19px;
+      color: var(--text-muted);
+      margin-bottom: 40px;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+ 
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 40px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+ 
+    footer a { color: var(--text-muted); text-decoration: none; }
+    footer a:hover { color: var(--text); }
+ 
+    /* ── ANIMAÇÕES ── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(28px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+ 
+    /* ── RESPONSIVO ── */
+    @media (max-width: 600px) {
+      nav { padding: 0 20px; }
+      .nav-links { display: none; }
+      .phone { width: 180px; height: 360px; }
+      .camera-back { width: 56px; height: 56px; top: 40px; left: 22px; }
+      .cam-lens { width: 16px; height: 16px; }
+    }

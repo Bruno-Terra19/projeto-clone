@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>iPhone 15 Pro — Apple</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        href="https://fonts.googleapis.com/css2?family=SF+Pro+Display:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <a class="nav-logo" href="#">&#63743;</a>
+        <ul class="nav-links">
+            <li><a href="#">Loja</a></li>
+            <li><a href="#">Mac</a></li>
+            <li><a href="#">iPad</a></li>
+            <li><a href="#">iPhone</a></li>
+            <li><a href="#">Watch</a></li>
+            <li><a href="#">Suporte</a></li>
+            <li><a href="#comprar" class="nav-cta">Comprar</a></li>
+        </ul>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="top-banner">
+        Pague em até <strong>12x sem juros</strong> ou economize <strong>10%</strong> no Pix. <a href="#">Saiba mais
+            →</a>
+    </div>
+
+    <!-- HERO -->
+    <section class="hero">
+        <p class="hero-eyebrow">Novo iPhone 15 Pro</p>
+        <h1 class="hero-title">É todo <span>Pro.</span></h1>
+        <p class="hero-subtitle">Titânio. Chip A17 Pro. Câmera profissional.</p>
+        <p class="price-tag">A partir de <strong>R$ 9.499</strong></p>
+        <div class="hero-buttons">
+            <a href="#comprar" class="btn btn-primary">Comprar</a>
+            <a href="#features" class="btn btn-secondary">Saiba mais</a>
+        </div>
+
+        <!-- TELEFONE CSS -->
+        <div class="phone-wrapper">
+            <div class="phone-scene">
+                <div class="phone" id="phone">
+                    <div class="side-btn btn-silent"></div>
+                    <div class="side-btn btn-vol-up"></div>
+                    <div class="side-btn btn-vol-down"></div>
+                    <div class="side-btn btn-power"></div>
+                    <div class="camera-back">
+                        <div class="cam-lens"></div>
+                        <div class="cam-lens"></div>
+                        <div class="cam-lens"></div>
+                    </div>
+                    <div class="phone-screen">
+                        <div class="camera-island">
+                            <div class="camera-dot"></div>
+                        </div>
+                        <div class="screen-glow" id="screenGlow"></div>
+                        <div class="screen-time">9:41</div>
+                        <div class="screen-date">Terça, 14 de abril</div>
+                    </div>
+                </div>
+            </div>
+            <div class="phone-shadow"></div>
+        </div>
+    </section>
+
+    <!-- SELETOR DE COR -->
+    <section class="color-section">
+        <h2>Cor</h2>
+        <p class="color-name" id="colorName">Verde Natural</p>
+        <div class="color-swatches">
+            <button class="swatch swatch-verde active" id="cor-verde" aria-label="Verde Natural"
+                data-nome="Verde Natural" data-cor="#4a5240" data-brilho="#6b7a5a" data-glow="rgba(120,180,100,.15)">
+            </button>
+
+            <button class="swatch swatch-preto" id="cor-preto" aria-label="Titânio Preto" data-nome="Titânio Preto"
+                data-cor="#2a2a2a" data-brilho="#3a3a3a" data-glow="rgba(200,200,200,.08)">
+            </button>
+
+            <button class="swatch swatch-branco" id="cor-branco" aria-label="Titânio Branco" data-nome="Titânio Branco"
+                data-cor="#c8c4be" data-brilho="#dedad6" data-glow="rgba(255,255,240,.1)">
+            </button>
+
+            <button class="swatch swatch-azul" id="cor-azul" aria-label="Titânio Azul" data-nome="Titânio Azul"
+                data-cor="#2a3f5f" data-brilho="#3d5a80" data-glow="rgba(60,120,200,.15)">
+            </button>
+
+            <button class="swatch swatch-dourado" id="cor-dourado" aria-label="Titânio Natural"
+                data-nome="Titânio Natural" data-cor="#9a7b4f" data-brilho="#c8a96e" data-glow="rgba(200,160,80,.12)">
+            </button>
+        </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <span class="feat-icon">📸</span>
+                <h3 class="feat-title">Câmera Pro de 48 MP</h3>
+                <p class="feat-desc">Sistema de câmera profissional com zoom óptico 5x e modo Cinematic 4K.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">⚡</span>
+                <h3 class="feat-title">Chip A17 Pro</h3>
+                <p class="feat-desc">O chip mais avançado já feito para iPhone. Com GPU de classe desktop e núcleo
+                    Neural de 16 núcleos.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🔩</span>
+                <h3 class="feat-title">Design em Titânio</h3>
+                <p class="feat-desc">Estrutura em titânio aeroespacial grau 5. Mais leve e resistente do que nunca.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🔋</span>
+                <h3 class="feat-title">Bateria que dura</h3>
+                <p class="feat-desc">Até 23 horas de reprodução de vídeo. Carregamento rápido com MagSafe e USB-C.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🌐</span>
+                <h3 class="feat-title">USB-C Ultra Rápido</h3>
+                <p class="feat-desc">Transfira vídeos ProRes a 10 Gb/s. Conecte câmeras, monitores e mais.</p>
+            </div>
+            <div class="feature-card">
+                <span class="feat-icon">🛡️</span>
+                <h3 class="feat-title">Ceramic Shield</h3>
+                <p class="feat-desc">O vidro frontal mais resistente de qualquer smartphone. Resistente a quedas e
+                    arranhões.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPECS -->
+    <section class="specs">
+        <h2>Especificações</h2>
+        <div class="spec-row">
+            <span class="spec-label">Tela</span>
+            <span class="spec-value">Super Retina XDR OLED 6,1" — 2556 × 1179 pixels, 460 ppi</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Chip</span>
+            <span class="spec-value">A17 Pro com CPU 6 núcleos e GPU 6 núcleos</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Câmera principal</span>
+            <span class="spec-value">48 MP, f/1.78, IOS de segunda geração</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Câmera frontal</span>
+            <span class="spec-value">12 MP, f/1.9, autofoco</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Armazenamento</span>
+            <span class="spec-value">128 GB / 256 GB / 512 GB / 1 TB</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Resistência</span>
+            <span class="spec-value">IP68 — até 6 metros por 30 minutos</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Bateria</span>
+            <span class="spec-value">Até 23h de vídeo — carregamento USB-C e MagSafe</span>
+        </div>
+        <div class="spec-row">
+            <span class="spec-label">Sistema</span>
+            <span class="spec-value">iOS 17</span>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="cta-section" id="comprar">
+        <h2>Pronto para o Pro?</h2>
+        <p>Escolha o seu modelo e comece a experimentar o iPhone mais avançado já criado.</p>
+        <a href="#" class="btn btn-primary">Comprar agora</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Copyright © 2024 Apple Inc. Todos os direitos reservados. &nbsp;|&nbsp; <a href="#">Política de
+                Privacidade</a> &nbsp;|&nbsp; <a href="#">Termos de Uso</a> &nbsp;|&nbsp; <a href="#">Mapa do Site</a>
+        </p>
+    </footer>
